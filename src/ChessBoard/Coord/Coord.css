@@ -1,0 +1,13 @@
+.white {
+  background-color: #eee;
+}
+
+.black {
+  background-color: #444;
+}
+
+.coords {
+  opacity: 0.5;
+  font-size: 10px;
+  position: absolute;
+}
